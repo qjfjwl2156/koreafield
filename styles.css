@@ -17,7 +17,7 @@ h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.15;margin:18px 0 14px}h1 span{
 .btn.off{color:var(--mute);cursor:default}
 .block{max-width:1080px;margin:auto;padding:56px 20px}
 .soft{background:var(--soft);max-width:none}.soft>*{max-width:1040px;margin-left:auto;margin-right:auto}
-h2{font-size:1.8rem;text-align:center}.sub{text-align:center;color:var(--mute);margin:6px 0 28px}
+h2{font-size:1.8rem;text-align:center}.sub{text-align:center;color:var(--mute);margin:6px auto 28px}
 .grid{display:grid;gap:18px;grid-template-columns:1fr}
 .card,.guide{background:#fff;border:1px solid #e9edf4;border-radius:var(--r);padding:22px;text-decoration:none;color:var(--ink);box-shadow:0 4px 14px rgba(29,36,51,.05)}
 .card{transition:transform .15s,box-shadow .15s}.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(29,36,51,.1)}
